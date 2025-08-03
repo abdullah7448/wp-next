@@ -1,0 +1,5 @@
+@mixin first-break{
+    @media (max-width:10px){
+        @content;
+    }
+}
